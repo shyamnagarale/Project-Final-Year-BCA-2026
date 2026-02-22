@@ -1,0 +1,62 @@
+/* Main App Background */
+.stApp {
+    background-color: #0f172a;
+}
+
+/* Hide Streamlit Menu & Footer */
+#MainMenu {visibility: hidden;}
+footer {visibility: hidden;}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background-color: #0f172a;
+    padding: 20px;
+    color: #ffffff;
+}
+
+/* Headings */
+h1{
+    color: #ffffff ! important;
+    font-weight: 400;
+}
+ h2, h3 {
+    color: #edeef0;
+    font-weight: 600;
+}
+
+/* Metric Cards */
+div{
+    border: 10px;
+    color: #ffffff !important;
+    font-weight: 500 !important;
+}
+/*metric label slightly soft*/
+div[data-testid="metric-container"][data-testid="stMetricLabel"]{
+    color: #d1d5db !important;
+}
+
+
+/* File uploader */
+div[data-testid="stFileUploader"]{
+    padding: 15px;
+    border-radius: 10px;
+    color: #000000 !important;
+} [data-testid="stFileUploader"]
+span{
+    color: #000000 !important;
+}
+
+/* Buttons */
+.stButton>button {
+    background-color: #0f172a;
+    color: rgb(250, 250, 250);
+    border-radius: 8px;
+    padding: 8px 16px;
+    border: none;
+    font-weight: 500;
+}
+
+.stButton>button:hover {
+    background-color: #0f172a;
+    color: rgb(253, 253, 253);
+}
